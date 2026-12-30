@@ -1,51 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Calculator</title>
-    <link rel="icon" type="image/vnd.microsoft.icon" href="assets/favicon.ico">
-    <link rel='stylesheet' href='styles/style.css'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calculateurs internes de matériaux de construction : béton, chape, Gyproc, Knauf, Mapei, carrelage, façade et toiture.">
+<title>Calculateurs de matériaux</title>
+<link rel="icon" type="image/vnd.microsoft.icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
-<main>
-    <header class='header'>
-        <img src='assets/logo.jpg' alt='logo'>
-        <nav class='navigation'>
-            <div class='navigation-group'>
-                <a href='pages/screed.html'>Chape prepare</a>
-                <a href='pages/concrete.html'>Beton prepare</a>
-                <a href='pages/volumeConcrete.html'>Volume du béton prepare</a>
-                <a href='pages/mortar.html'>Mortier à maçonner</a>
-            </div>
-            <div class='navigation-group'>
-                <a href='pages/cloison.html'>Cloison Gyproc</a>
-                <a href='pages/fauxplafond.html'>Faux Plafond</a>
-                <a href='pages/fauxplafondrockfon.html'>Faux plafond Rockfon</a>
-                <a href='pages/roof.html'>Calculation la tuile en terre cuite</a>
-            </div>
-            <div class='navigation-group'>
-                <a href='pages/mp75.html'>Consommation Knauf MP75</a>
-                <a href='pages/up210.html'>Consommation Knauf Up210</a>
-                <a href='pages/knaufbucket.html'>Consommation Knauf Fill & Finish et Super Finish</a>
-                <a href='pages/mapeiegaline.html'>Consommation l'egaline Mapei</a>
-                <a href='pages/silancolor.html'>Consommation Mapei Silancolor</a>
-            </div>
-            <div class='navigation-group'>
-                <a href='pages/bioflex.html'>Consommation de colle à carrelage Kerakoll Bioflex</a>
-                <a href='pages/tiles.html'>Calcul du nombre de paquets de carrelage</a>
-                <a href='pages/keracolor.html'>Consommation de joints de carrelage</a>
-                <a href='pages/pave.html'>Calcul des paves pour une surface</a>
-            </div>
-            <div class='navigation-group'>
-                <a href='pages/wienerberger.html'>Calculatrice quantité briques de parement</a>
-                <a href='pages/tuile.html'>Calculator Tuile</a>
-                <a href='pages/facade.html'>Calculator le matériau de la façade</a>
-            </div>
-        </nav>
-    </header>
+<header class="topbar">
+  <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="Logo"><span>Calculateurs de matériaux</span></a>
+</header>
+<main class="home">
+  <div class="hero">
+    <img class="hero-logo" src="assets/logo.jpg" alt="Logo">
+    <h1>Calculateurs de matériaux</h1>
+    <p>Usage interne — quantités de béton, chape, plaques, enduits, carrelage et matériaux de façade.</p>
+    <label class="search"><span class="sr-only">Rechercher un calculateur</span>
+      <input id="search" type="search" placeholder="Rechercher : béton, Knauf, carrelage…" autocomplete="off">
+    </label>
+    <p id="no-results" class="no-results" hidden>Aucun calculateur trouvé.</p>
+  </div>
+  <section class="category"><h2>Béton, chape et mortier</h2><div class="cards"><a class="card" href="pages/screed.html" data-search="chape préparée béton, chape et mortier"><span>Chape préparée</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/concrete.html" data-search="béton préparé béton, chape et mortier"><span>Béton préparé</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/volumeConcrete.html" data-search="volume de béton préparé béton, chape et mortier"><span>Volume de béton préparé</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/mortar.html" data-search="mortier à maçonner béton, chape et mortier"><span>Mortier à maçonner</span><span class="card-arrow" aria-hidden="true">→</span></a></div></section><section class="category"><h2>Cloisons et faux plafonds</h2><div class="cards"><a class="card" href="pages/cloison.html" data-search="cloison gyproc cloisons et faux plafonds"><span>Cloison Gyproc</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/fauxplafond.html" data-search="faux plafond cloisons et faux plafonds"><span>Faux plafond</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/fauxplafondrockfon.html" data-search="faux plafond rockfon cloisons et faux plafonds"><span>Faux plafond Rockfon</span><span class="card-arrow" aria-hidden="true">→</span></a></div></section><section class="category"><h2>Enduits, égalines et finitions</h2><div class="cards"><a class="card" href="pages/mp75.html" data-search="consommation knauf mp75 enduits, égalines et finitions"><span>Consommation Knauf MP75</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/up210.html" data-search="consommation knauf up210 enduits, égalines et finitions"><span>Consommation Knauf UP210</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/knaufbucket.html" data-search="knauf fill &amp; finish / super finish enduits, égalines et finitions"><span>Knauf Fill &amp; Finish / Super Finish</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/mapeiegaline.html" data-search="égaline mapei enduits, égalines et finitions"><span>Égaline Mapei</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/silancolor.html" data-search="mapei silancolor enduits, égalines et finitions"><span>Mapei Silancolor</span><span class="card-arrow" aria-hidden="true">→</span></a></div></section><section class="category"><h2>Carrelage et pavés</h2><div class="cards"><a class="card" href="pages/bioflex.html" data-search="colle à carrelage kerakoll bioflex carrelage et pavés"><span>Colle à carrelage Kerakoll Bioflex</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/tiles.html" data-search="nombre de paquets de carrelage carrelage et pavés"><span>Nombre de paquets de carrelage</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/keracolor.html" data-search="joints de carrelage keracolor carrelage et pavés"><span>Joints de carrelage Keracolor</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/pave.html" data-search="pavés pour une surface carrelage et pavés"><span>Pavés pour une surface</span><span class="card-arrow" aria-hidden="true">→</span></a></div></section><section class="category"><h2>Façade, toiture et briques</h2><div class="cards"><a class="card" href="pages/wienerberger.html" data-search="briques de parement wienerberger façade, toiture et briques"><span>Briques de parement Wienerberger</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/tuile.html" data-search="tuiles façade, toiture et briques"><span>Tuiles</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/roof.html" data-search="tuile en terre cuite façade, toiture et briques"><span>Tuile en terre cuite</span><span class="card-arrow" aria-hidden="true">→</span></a><a class="card" href="pages/facade.html" data-search="matériaux de façade façade, toiture et briques"><span>Matériaux de façade</span><span class="card-arrow" aria-hidden="true">→</span></a></div></section>
 </main>
+<script>
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const input=document.getElementById('search');
+input.addEventListener('input',()=>{
+  const q=norm(input.value.trim());let visible=0;
+  document.querySelectorAll('.category').forEach(sec=>{
+    let any=false;
+    sec.querySelectorAll('.card').forEach(card=>{
+      const show=!q||norm(card.dataset.search).includes(q);
+      card.hidden=!show;if(show){any=true;visible++;}
+    });
+    sec.hidden=!any;
+  });
+  document.getElementById('no-results').hidden=visible>0;
+});
+</script>
 </body>
 </html>

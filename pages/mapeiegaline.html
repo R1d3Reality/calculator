@@ -1,22 +1,25 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Consommation l'egaline Mapei</title>
-    <link rel='stylesheet' href='../styles/style.css'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calculateur interne : Égaline Mapei.">
+<title>Égaline Mapei</title>
+<link rel="icon" type="image/vnd.microsoft.icon" href="../assets/favicon.ico">
+<link rel="stylesheet" href="../styles/style.css">
 </head>
 <body>
+<header class="topbar">
+  <a class="back" href="../index.html">← Tous les calculateurs</a>
+  <span class="topbar-title">Égaline Mapei</span>
+  <select class="nav-select" aria-label="Choisir un calculateur" onchange="if(this.value)location.href=this.value"><option value="">Aller à un calculateur…</option><optgroup label="Béton, chape et mortier"><option value="screed.html">Chape préparée</option><option value="concrete.html">Béton préparé</option><option value="volumeConcrete.html">Volume de béton préparé</option><option value="mortar.html">Mortier à maçonner</option></optgroup><optgroup label="Cloisons et faux plafonds"><option value="cloison.html">Cloison Gyproc</option><option value="fauxplafond.html">Faux plafond</option><option value="fauxplafondrockfon.html">Faux plafond Rockfon</option></optgroup><optgroup label="Enduits, égalines et finitions"><option value="mp75.html">Consommation Knauf MP75</option><option value="up210.html">Consommation Knauf UP210</option><option value="knaufbucket.html">Knauf Fill &amp; Finish / Super Finish</option><option value="mapeiegaline.html" selected>Égaline Mapei</option><option value="silancolor.html">Mapei Silancolor</option></optgroup><optgroup label="Carrelage et pavés"><option value="bioflex.html">Colle à carrelage Kerakoll Bioflex</option><option value="tiles.html">Nombre de paquets de carrelage</option><option value="keracolor.html">Joints de carrelage Keracolor</option><option value="pave.html">Pavés pour une surface</option></optgroup><optgroup label="Façade, toiture et briques"><option value="wienerberger.html">Briques de parement Wienerberger</option><option value="tuile.html">Tuiles</option><option value="roof.html">Tuile en terre cuite</option><option value="facade.html">Matériaux de façade</option></optgroup></select>
+</header>
 <div class='container'>
   <form class='calculator'>
-    <h3 class='title'>
-      Consommation l'egaline Mapei
-    </h3>
+    <h3 class='title'>Égaline Mapei</h3>
     <h4>
       <label for='mapei'>
-        Choisir l'egaline Mapei
+        Choisir l'égaline Mapei
       </label>
     </h4>
     <select id='mapei' onchange='calculateMapei()'>
@@ -27,20 +30,20 @@
     </select>
     <h4>
       <label for='surface-mapei'>
-        Surface au sol (m2)
+        Surface au sol (m²)
       </label>
     </h4>
-    <input type='number' id='surface-mapei' placeholder='Surface au sol' />
+    <input type='number' id='surface-mapei' placeholder='Surface au sol' / min="0" inputmode="decimal" step="any">
     <h4>
       <label for='thick-mapei'>
         Epaisseur (mm)
       </label>
     </h4>
-    <input type='number' id='thick-mapei' placeholder='Epaisseur (mm)'>
+    <input type='number' id='thick-mapei' placeholder='Epaisseur (mm)' min="0" inputmode="decimal" step="any">
     <span id='result-mapei-bag'>Nombre de sacs de 25kg: 0 pcs</span>
   </form>
 </div>
 
-</body>
 <script src='../javascript/calculateMapei.js'></script>
+</body>
 </html>
