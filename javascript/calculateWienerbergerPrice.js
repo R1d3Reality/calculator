@@ -69,13 +69,13 @@
     var pallets = needed > 0 ? Math.ceil(needed / pal) : 0;
     var pcsInPallets = pallets * pal;
 
-    var sell1000 = r[5] * coef;
-    var sellM2 = sell1000 / 1000 * pcsPerM2;
-    var sellTotal = pcsInPallets / 1000 * sell1000;
+    var sellPc = Math.round(r[5] * coef) / 1000;
+    var sellM2 = sellPc * pcsPerM2;
+    var sellTotal = pcsInPallets * sellPc;
 
     result.innerHTML =
       '<p><strong>' + r[0] + ' ' + label(r) + '</strong></p>' +
-      '<p>Prix : <strong>' + (sell1000 / 1000).toFixed(3).replace('.', ',') + ' € / pc</strong> — ' +
+      '<p>Prix : <strong>' + sellPc.toFixed(3).replace('.', ',') + ' € / pc</strong> — ' +
       eur.format(sellM2) + ' / m² (joint ' + jointMm + ' mm)</p>' +
       '<p>Quantité nécessaire : ' + num.format(needed) + ' pc → ' + num.format(pallets) +
       ' palette(s) = ' + num.format(pcsInPallets) + ' pc (' + num.format(pal) + ' pc/palette)</p>' +
