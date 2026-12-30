@@ -54,7 +54,7 @@
   function calculate() {
     var r = WIENERBERGER_PRICES[Number(select.value)];
     if (!r) { result.innerHTML = 'Aucune brique trouvée.'; note.textContent = ''; return; }
-    var coef = r[0] === 'Wasserstrich Special' ? 1.10 : 0.85 * 1.10;
+    var coef = (r[0] === 'Wasserstrich Special' ? 1 : 0.85) / 0.90;
     var pcs12 = r[6], pcs5 = r[7], pal = r[8];
     var jointMm = joint.value === '5' ? 5 : 12;
     var pcsPerM2 = jointMm === 5 ? pcs5 : pcs12;
