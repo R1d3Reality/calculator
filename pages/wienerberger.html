@@ -6,7 +6,7 @@
 <meta name="description" content="Calculateur interne : Briques de parement Wienerberger.">
 <title>Briques de parement Wienerberger</title>
 <link rel="icon" type="image/vnd.microsoft.icon" href="../assets/favicon.ico">
-<link rel="stylesheet" href="../styles/style.css?v=2">
+<link rel="stylesheet" href="../styles/style.css?v=3">
 </head>
 <body>
 <header class="topbar">
@@ -264,8 +264,36 @@
         <div class='wrapper-by-bag-item'>
             <span id='result-brick5'>Pour joint 5mm: nombre de pièces: 0 pcs, nombre de palettes 0 palettes</span>
         </div>
+        <section class="price-block">
+            <h3>Prix Wienerberger</h3>
+            <label for="price-search">Rechercher une brique (collection, couleur, format, art.) :</label>
+            <input type="text" id="price-search" placeholder="Ex. : Gris Agate, Iluzo, 12150001…" autocomplete="off">
+            <label for="price-brick">Brique (liste de prix 18/05/2026) :</label>
+            <select id="price-brick"></select>
+            <div class="price-grid">
+                <div>
+                    <label for="price-surface">Surface m²</label>
+                    <input type="number" id="price-surface" placeholder="Surface" min="0" inputmode="decimal" step="any">
+                </div>
+                <div>
+                    <label for="price-pieces">ou nombre de pièces</label>
+                    <input type="number" id="price-pieces" placeholder="Pièces" min="0" inputmode="decimal" step="any">
+                </div>
+                <div>
+                    <label for="price-joint">Joint</label>
+                    <select id="price-joint">
+                        <option value="12" selected>12 mm</option>
+                        <option value="5">5 mm</option>
+                    </select>
+                </div>
+            </div>
+            <p id="price-note" class="price-note"></p>
+            <div id="price-result" class="price-result"></div>
+        </section>
     </form>
 </div>
 <script src='../javascript/calculateWienerberger.js'></script>
+<script src='../javascript/wienerbergerPrices.js'></script>
+<script src='../javascript/calculateWienerbergerPrice.js'></script>
 </body>
 </html>
