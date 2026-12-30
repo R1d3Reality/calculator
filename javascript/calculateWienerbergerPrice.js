@@ -75,7 +75,7 @@
 
     result.innerHTML =
       '<p><strong>' + r[0] + ' ' + label(r) + '</strong></p>' +
-      '<p>Prix : <strong>' + eur.format(sell1000) + ' / 1000 pc</strong> — ' +
+      '<p>Prix : <strong>' + (sell1000 / 1000).toFixed(3).replace('.', ',') + ' € / pc</strong> — ' +
       eur.format(sellM2) + ' / m² (joint ' + jointMm + ' mm)</p>' +
       '<p>Quantité nécessaire : ' + num.format(needed) + ' pc → ' + num.format(pallets) +
       ' palette(s) = ' + num.format(pcsInPallets) + ' pc (' + num.format(pal) + ' pc/palette)</p>' +
